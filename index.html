@@ -4,50 +4,66 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Parohia Ortodoxă Română „Sfântul Cuvios Nicodim de la Tismana” – Ferrara</title>
-  <meta name="description" content="Site-ul oficial al Parohiei Ortodoxe Române Sfântul Cuvios Nicodim de la Tismana din Ferrara (Via Carlo Mayr 44). Programul slujbelor, anunțuri și viața comunității." />
+  <meta name="description" content="Portalul oficial al Parohiei Ortodoxe Române Sfântul Cuvios Nicodim de la Tismana din Ferrara (Biserica Sfinții Cosma și Damian, Via Carlo Mayr 44). Program liturgic, anunțuri, cateheză și viața comunității." />
 
-  <!-- Google Fonts: Cinzel & Cormorant Garamond (liturgic/solemn) + Plus Jakarta Sans (claritate modernă) -->
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- TOP BAR ISTITUZIONALE (Ispirata a Episcopia Italiei) -->
+  <!-- 1. TOP BAR ISTITUZIONALE (Stile Episcopia Italiei) -->
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-links">
         <a href="https://www.episcopia-italiei.it/ro" target="_blank" rel="noopener">Episcopia Italiei</a>
-        <span>•</span>
+        <span class="sep">•</span>
+        <a href="https://patriarhia.ro" target="_blank" rel="noopener">Patriarhia Română</a>
+        <span class="sep">•</span>
         <a href="https://basilica.ro" target="_blank" rel="noopener">Basilica.ro</a>
-        <span>•</span>
+        <span class="sep">•</span>
         <a href="https://doxologia.ro" target="_blank" rel="noopener">Doxologia.ro</a>
-        <span>•</span>
+        <span class="sep">•</span>
+        <a href="https://www.trinitas.tv" target="_blank" rel="noopener">Trinitas TV</a>
+        <span class="sep">•</span>
         <a href="https://www.calendar-ortodox.ro" target="_blank" rel="noopener" data-i18n="topCalendar">Calendar Ortodox</a>
       </div>
 
-      <div class="lang-switch" aria-label="Selector limbă">
-        <span class="lang-label" data-i18n="selectLang">Limba:</span>
-        <button type="button" class="lang-btn active" data-lang="ro">RO</button>
-        <button type="button" class="lang-btn" data-lang="it">IT</button>
+      <div class="top-right-tools">
+        <div class="top-socials" aria-label="Rețele sociale">
+          <a href="#contact" title="Facebook Parohie" aria-label="Facebook">FB</a>
+          <a href="#contact" title="YouTube Parohie" aria-label="YouTube">YT</a>
+          <a href="#contact" title="WhatsApp Parohie" aria-label="WhatsApp">WA</a>
+        </div>
+
+        <div class="lang-switch" aria-label="Selector limbă">
+          <span class="lang-label" data-i18n="selectLang">Limba:</span>
+          <button type="button" class="lang-btn active" data-lang="ro">RO</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- HEADER SOLENNE -->
+  <!-- 2. HEADER SOLENNE CON EMBLEMA BIZANTINA E BARRA RICERCA -->
   <header class="site-header">
     <div class="container header-inner">
       <div class="parish-brand">
-        <!-- Croce Ortodossa Stylizzata SVG -->
         <div class="orthodox-crest" aria-hidden="true">
-          <svg viewBox="0 0 100 120" width="54" height="64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="46" y="8" width="8" height="104" rx="1.5" fill="#C59B27"/>
-            <rect x="32" y="22" width="36" height="6.5" rx="1.5" fill="#C59B27"/>
-            <rect x="18" y="44" width="64" height="8" rx="1.5" fill="#C59B27"/>
-            <polygon points="34,88 66,76 66,83 34,95" fill="#C59B27"/>
-            <circle cx="50" cy="48" r="14" stroke="#6B1D24" stroke-width="2.5" fill="none"/>
+          <svg viewBox="0 0 120 140" width="66" height="76" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="70" r="56" stroke="#C59B27" stroke-width="2" fill="#FAF7F2"/>
+            <circle cx="60" cy="70" r="50" stroke="#6B1D24" stroke-width="1" stroke-dasharray="3 3"/>
+            <rect x="56" y="18" width="8" height="104" rx="1.5" fill="#C59B27"/>
+            <rect x="40" y="34" width="40" height="6.5" rx="1.5" fill="#C59B27"/>
+            <rect x="24" y="58" width="72" height="8.5" rx="1.5" fill="#C59B27"/>
+            <polygon points="42,102 78,89 78,96 42,109" fill="#C59B27"/>
+            <text x="31" y="49" fill="#6B1D24" font-family="Cinzel, serif" font-size="10" font-weight="700">IC</text>
+            <text x="75" y="49" fill="#6B1D24" font-family="Cinzel, serif" font-size="10" font-weight="700">XC</text>
+            <text x="27" y="79" fill="#6B1D24" font-family="Cinzel, serif" font-size="9" font-weight="700">NI</text>
+            <text x="77" y="79" fill="#6B1D24" font-family="Cinzel, serif" font-size="9" font-weight="700">KA</text>
           </svg>
         </div>
 
@@ -58,7 +74,12 @@
         </div>
       </div>
 
-      <div class="header-cta">
+      <div class="header-actions">
+        <div class="search-box">
+          <input type="search" id="siteSearchInput" placeholder="Caută în site..." aria-label="Caută în site" />
+          <button type="button" id="siteSearchBtn" aria-label="Caută">🔍</button>
+        </div>
+
         <div class="priest-badge">
           <span class="badge-label" data-i18n="parishPriestLabel">Preot Paroh</span>
           <strong>Pr. Vasile Jora</strong>
@@ -66,58 +87,123 @@
       </div>
     </div>
 
-    <!-- NAVIGAZIONE PRINCIPALE -->
+    <!-- 3. NAVIGAZIONE PRINCIPALE CON MENU A TENDINA -->
     <nav class="main-nav" aria-label="Meniu principal">
       <div class="container nav-inner">
         <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-expanded="false">
-          ☰ <span data-i18n="menuLabel">Meniu</span>
+          ☰ <span data-i18n="menuLabel">Meniu Parohie</span>
         </button>
+
         <ul class="nav-list" id="navList">
           <li><a href="#acasa" class="active" data-i18n="navHome">ACASĂ</a></li>
-          <li><a href="#sarbatoare" data-i18n="navFeast">HRAM & SĂRBĂTORI</a></li>
+
+          <li class="has-dropdown">
+            <a href="#istoric" data-i18n="navParish">PAROHIA ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="#istoric" data-i18n="dropHistory">Istoricul Parohiei</a></li>
+              <li><a href="#biserica-gazda" data-i18n="dropChurch">Biserica „Sfinții Cosma și Damian”</a></li>
+              <li><a href="#preot-paroh" data-i18n="dropPriest">Preotul Paroh Vasile Jora</a></li>
+              <li><a href="#galerie" data-i18n="dropGallery">Galerie Foto</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#sarbatoare" class="highlight-nav" data-i18n="navFeast">HRAM & SĂRBĂTORI</a></li>
           <li><a href="#program" data-i18n="navSchedule">PROGRAM LITURGIC</a></li>
-          <li><a href="#istoric" data-i18n="navHistory">ISTORIC & PAROHIE</a></li>
-          <li><a href="#taine" data-i18n="navSacraments">TAINE ȘI IERURGII</a></li>
+
+          <li class="has-dropdown">
+            <a href="#activitati" data-i18n="navActivities">ACTIVITĂȚI ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="#activitati" data-i18n="dropSchool">Școala Parohială</a></li>
+              <li><a href="#activitati" data-i18n="dropYouth">Grupul de Tineri</a></li>
+              <li><a href="#activitati" data-i18n="dropChoir">Corul Parohiei</a></li>
+              <li><a href="#activitati" data-i18n="dropCharity">Activitate Filantropică</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <a href="#taine" data-i18n="navResources">RESURSE & TAINE ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="#taine" data-i18n="dropBaptism">Sfântul Botez</a></li>
+              <li><a href="#taine" data-i18n="dropWedding">Sfânta Cununie</a></li>
+              <li><a href="#taine" data-i18n="dropBlessing">Sfeștanie și Spovedanie</a></li>
+              <li><a href="#cuvant-duhovnicesc" data-i18n="dropSpiritual">Cuvânt de folos</a></li>
+            </ul>
+          </li>
+
           <li><a href="#contact" data-i18n="navContact">CONTACT & DONAȚII</a></li>
         </ul>
       </div>
     </nav>
   </header>
 
-  <!-- BANNER TROPAR / VERSO LITURGICO (Stile Episcopia Italiei) -->
-  <section class="tropar-banner" id="acasa">
+  <!-- 4. TICKER AVVISI RAPIDI -->
+  <div class="news-ticker-bar">
+    <div class="container ticker-inner">
+      <span class="ticker-label" data-i18n="tickerBadge">ANUNȚURI RAPIDE</span>
+      <div class="ticker-track-wrapper">
+        <div class="ticker-track" id="tickerTrack">
+          <!-- Popolato da data.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. HERO SLIDER CAROSELLO (3 SLIDE ISTITUZIONALI) -->
+  <section class="hero-slider-section" id="acasa">
+    <div class="hero-slider" id="heroSlider">
+      <!-- Slide popolati dinamicamente da data.js -->
+    </div>
+    <button type="button" class="slider-arrow prev" id="sliderPrev" aria-label="Slide anterior">❮</button>
+    <button type="button" class="slider-arrow next" id="sliderNext" aria-label="Slide următor">❯</button>
+    <div class="slider-dots" id="sliderDots"></div>
+  </section>
+
+  <!-- 6. BANNER TROPAR AUTENTICO SFÂNTUL NICODIM DE LA TISMANA (GLASUL 8) -->
+  <section class="tropar-banner">
     <div class="container tropar-inner">
-      <div class="tropar-ornament">☩</div>
+      <div class="tropar-header-ornament">
+        <span class="line"></span>
+        <span class="cross">☩</span>
+        <span class="line"></span>
+      </div>
       <blockquote class="tropar-quote" data-i18n="troparText">
-        „Întru tine, Părinte, cu osârdie s-a mântuit cel după chip; că luând crucea, ai urmat lui Hristos și lucrând ai învățat să nu se uite la trup, căci este trecător, ci să poarte grijă de suflet, de lucrul cel nemuritor.”
+        „Celui Ce a Răsărit din Fecioara, Mai Marelui Păstorilor, ca o oaie de turmă ai urmat, Părinte al nostru Sfinte Nicodim. Cu postul, cu privegherea şi cu rugăciunile, te-ai făcut lucrător sfinţit de cele cereşti, tămăduind sufletele celor ce aleargă la tine cu credinţă. Pentru aceasta strigăm: Slavă Celui Ce te-a preaslăvit pe tine; Slavă Celui Ce ţi-a dat ţie putere; Slavă Celui Ce a arătat tuturor prin tine îndreptare.”
       </blockquote>
-      <cite class="tropar-source" data-i18n="troparRef">Troparul Sfântului Cuvios Nicodim de la Tismana (26 Decembrie)</cite>
+      <cite class="tropar-source" data-i18n="troparRef">Troparul Sfântului Cuvios Nicodim de la Tismana, Glasul 8 (26 Decembrie)</cite>
     </div>
   </section>
 
-  <!-- SEZIONE SPECIALE FESTIVITÀ / HRAM (Aggiornabile ad ogni grande festa!) -->
+  <!-- 7. SEZIONE SPECIALE FESTIVITÀ & HRAM (CON COUNTDOWN LIVE AL 26 DICEMBRE) -->
   <section class="special-feast-section" id="sarbatoare">
     <div class="container">
       <div class="feast-card">
-        <div class="feast-badge">
-          <span data-i18n="feastTag">EVENIMENT SPECIAL • HRAMUL PAROHIEI</span>
+        <div class="feast-top-row">
+          <div class="feast-badge">
+            <span data-i18n="feastTag">EVENIMENT SPECIAL • HRAMUL PAROHIEI</span>
+          </div>
+
+          <div class="feast-countdown" aria-label="Numărătoare inversă până la Hram">
+            <span class="countdown-title" data-i18n="countdownLabel">Până la Hram (26 Dec):</span>
+            <div class="countdown-boxes">
+              <div class="cd-box"><strong id="cdDays">00</strong><small data-i18n="cdDays">Zile</small></div>
+              <div class="cd-box"><strong id="cdHours">00</strong><small data-i18n="cdHours">Ore</small></div>
+              <div class="cd-box"><strong id="cdMins">00</strong><small data-i18n="cdMins">Min</small></div>
+              <div class="cd-box"><strong id="cdSecs">00</strong><small data-i18n="cdSecs">Sec</small></div>
+            </div>
+          </div>
         </div>
+
         <div class="feast-grid">
           <div class="feast-info">
             <h2 id="feastTitle">Nașterea Domnului și Hramul Parohiei — Sfântul Cuvios Nicodim de la Tismana</h2>
-            <p class="feast-desc" id="feastDescription">
-              Cu bucurie duhovnicească invităm toți credincioșii din Ferrara și împrejurimi să participăm împreună la sfintele slujbe ale Nașterii Domnului și la prăznuirea ocrotitorului parohiei noastre, Sfântul Cuvios Nicodim de la Tismana.
-            </p>
-            <div class="feast-highlights" id="feastScheduleList">
-              <!-- Popolato dinamicamente da data.js -->
-            </div>
+            <p class="feast-desc" id="feastDescription"></p>
+            <div class="feast-highlights" id="feastScheduleList"></div>
           </div>
 
           <div class="feast-visual">
             <div class="icon-frame">
-              <!-- Sostituisci il src con img/sfantul-nicodim.jpg appena hai l'icona -->
-              <img src="https://placehold.co/420x520/6B1D24/FAF7F2?text=Icoana+Sf.+Nicodim%0Ade+la+Tismana" alt="Sfântul Cuvios Nicodim de la Tismana" id="feastImage" />
-              <span class="icon-caption" data-i18n="feastIconCaption">Sfântul Cuvios Nicodim de la Tismana • 26 Decembrie</span>
+              <img src="https://placehold.co/440x520/6B1D24/FAF7F2?text=Icoana+Sf%C3%A2ntului+Cuvios%0ANicodim+de+la+Tismana%0A(26+Decembrie)" alt="Sfântul Cuvios Nicodim de la Tismana" id="feastImage" />
+              <span class="icon-caption" data-i18n="feastIconCaption">Sfântul Cuvios Nicodim de la Tismana • Ocrotitorul Parohiei noastre</span>
             </div>
           </div>
         </div>
@@ -125,141 +211,176 @@
     </div>
   </section>
 
-  <!-- LAYOUT PRINCIPALE A 2 COLONNE (Come Episcopia Italiei: Feed Notizie + Sidebar Liturgica) -->
+  <!-- 8. CONTENUTO PRINCIPALE A 2 COLONNE (STILE EPISCOPIA ITALIEI) -->
   <main class="main-content">
     <div class="container main-grid">
 
-      <!-- COLONNA SINISTRA: NOTIZIE, STORIA E VITA PARROCCHIALE -->
+      <!-- COLONNA PRINCIPALE (SINISTRA) -->
       <div class="content-column">
 
-        <!-- HERO FOTO CHIESA -->
-        <article class="church-showcase">
-          <div class="showcase-media">
-            <!-- Sostituisci con img/biserica-interior.jpg appena hai le foto dalla Preoteasă -->
-            <img src="https://placehold.co/900x460/181F2C/C59B27?text=Biserica+Sfin%C8%9Bii+Cosma+%C8%99i+Damian+%E2%80%A2+Catapeteasma" alt="Interiorul Bisericii din Ferrara" />
-            <div class="showcase-overlay">
-              <span class="showcase-pill" data-i18n="welcomeBadge">Bine ați venit în comunitatea noastră</span>
-              <h2 data-i18n="welcomeHeading">O casă a rugăciunii și a comuniunii ortodoxe în inima orașului Ferrara</h2>
+        <!-- A. FEED NOTIZIE E CATECHESI CON FILTRI E MODAL "CITEȘTE MAI DEPARTE" -->
+        <section class="news-section" id="stiri">
+          <div class="section-header-flex">
+            <div class="section-header">
+              <h3><span class="cross-bullet">☩</span> <span data-i18n="newsSectionTitle">Știri, Anunțuri și Cateheză</span></h3>
+              <div class="gold-line"></div>
+            </div>
+
+            <div class="category-filters" id="newsFilters">
+              <button type="button" class="filter-btn active" data-cat="all" data-i18n="catAll">Toate</button>
+              <button type="button" class="filter-btn" data-cat="anunturi" data-i18n="catNews">Anunțuri</button>
+              <button type="button" class="filter-btn" data-cat="cateheza" data-i18n="catCatechesis">Cateheză</button>
+              <button type="button" class="filter-btn" data-cat="comunitate" data-i18n="catCommunity">Comunitate</button>
             </div>
           </div>
-        </article>
 
-        <!-- FEED ANUNȚURI ȘI ȘTIRI PAROHIALE -->
-        <section class="news-section">
-          <div class="section-header">
-            <h3><span class="cross-bullet">☩</span> <span data-i18n="newsSectionTitle">Anunțuri și Viața Parohiei</span></h3>
-            <div class="gold-line"></div>
-          </div>
-
-          <div class="news-list" id="newsFeed">
-            <!-- Popolato dinamicamente da data.js -->
-          </div>
+          <div class="news-list" id="newsFeed"></div>
         </section>
 
-        <!-- SEZIONE STORIA DELLA PARROCCHIA -->
+        <!-- B. STORIA DELLA PARROCCHIA & LA CHIESA DEI SANTI COSMA E DAMIANO -->
         <section class="history-section" id="istoric">
           <div class="section-header">
-            <h3><span class="cross-bullet">☩</span> <span data-i18n="historySectionTitle">Istoricul Parohiei Noastre</span></h3>
+            <h3><span class="cross-bullet">☩</span> <span data-i18n="historySectionTitle">Istoricul Parohiei și Lăcașul de Cult</span></h3>
             <div class="gold-line"></div>
           </div>
 
-          <div class="history-box">
-            <p data-i18n="historyP1">
-              Parohia Ortodoxă Română din Ferrara, pusă sub ocrotirea <strong>Sfântului Cuvios Nicodim de la Tismana</strong>, adună laolaltă credincioșii români și ortodocși din orașul Ferrara și din localitățile învecinate, păstrând vie credința strămoșească, limba și tradițiile noastre sfinte.
-            </p>
-            <p data-i18n="historyP2">
-              Slujbele parohiale se săvârșesc în istorica <strong>Biserică „Sfinții Cosma și Damian” (Via Carlo Mayr 44, Ferrara)</strong>, un loc plin de pace și rugăciune, unde sub păstorirea <strong>Părintelui Paroh Vasile Jora</strong> comunitatea crește prin participarea la Sfânta Liturghie, cateheză și activități dedicate copiilor și tinerilor.
-            </p>
-            <div class="info-note" data-i18n="historyPlaceholderNote">
-              * Textul complet al istoricului parohiei va fi actualizat cu detaliile oferite de Părintele Paroh și Doamna Preoteasă.
+          <div class="history-card">
+            <div class="history-tabs">
+              <button type="button" class="tab-btn active" data-tab="parohie" data-i18n="tabParish">Parohia „Sf. Nicodim de la Tismana”</button>
+              <button type="button" class="tab-btn" data-tab="biserica" id="biserica-gazda" data-i18n="tabChurch">Biserica „Sfinții Cosma și Damian”</button>
+              <button type="button" class="tab-btn" data-tab="sfantul" data-i18n="tabSaint">Viața Sfântului Nicodim</button>
+            </div>
+
+            <div class="tab-panel active" id="panel-parohie">
+              <p data-i18n="historyP1"></p>
+              <p data-i18n="historyP2"></p>
+              <div class="info-note" data-i18n="historyPlaceholderNote"></div>
+            </div>
+
+            <div class="tab-panel" id="panel-biserica">
+              <p data-i18n="churchHistoryP1"></p>
+              <p data-i18n="churchHistoryP2"></p>
+            </div>
+
+            <div class="tab-panel" id="panel-sfantul">
+              <p data-i18n="saintLifeP1"></p>
+              <p data-i18n="saintLifeP2"></p>
             </div>
           </div>
         </section>
 
-        <!-- SEZIONE TAINE ȘI IERURGII (Guida pratica per i fedeli) -->
-        <section class="sacraments-section" id="taine">
+        <!-- C. ATTIVITÀ PARROCCHIALI (4 SCHEDE) -->
+        <section class="activities-section" id="activitati">
           <div class="section-header">
-            <h3><span class="cross-bullet">☩</span> <span data-i18n="sacramentsTitle">Sfintele Taine și Ierurgii</span></h3>
+            <h3><span class="cross-bullet">☩</span> <span data-i18n="activitiesSectionTitle">Viața și Activitățile Comunității</span></h3>
             <div class="gold-line"></div>
           </div>
 
-          <div class="sacraments-grid">
-            <div class="sacrament-card">
-              <h4 data-i18n="baptismTitle">Sfântul Botez</h4>
-              <p data-i18n="baptismDesc">Programarea botezului se face din timp împreună cu Părintele Paroh. Nașii trebuie să fie creștini ortodocși cununați religios. Sunt necesare certificatul de naștere al copilului și acordul părinților.</p>
-            </div>
-            <div class="sacrament-card">
-              <h4 data-i18n="weddingTitle">Sfânta Cununie</h4>
-              <p data-i18n="weddingDesc">Pentru săvârșirea Sfintei Taine a Cununiei este necesar certificatul de căsătorie civilă, adeverințele de botez ale mirilor și o întâlnire prealabilă de pregătire duhovnicească cu Părintele Paroh.</p>
-            </div>
-            <div class="sacrament-card">
-              <h4 data-i18n="blessingTitle">Sfeștanie și Spovedanie</h4>
-              <p data-i18n="blessingDesc">Pentru sfințirea casei (Sfeștanie), pomeniri sau spovedanie în afara programului obișnuit, credincioșii pot lua legătura direct cu Părintele Vasile Jora.</p>
-            </div>
+          <div class="activities-grid" id="activitiesGrid"></div>
+        </section>
+
+        <!-- D. SFINTELE TAINE ȘI IERURGII (GUIDA PRATICA COMPLETA) -->
+        <section class="sacraments-section" id="taine">
+          <div class="section-header">
+            <h3><span class="cross-bullet">☩</span> <span data-i18n="sacramentsTitle">Sfintele Taine și Ierurgii (Ghid Practic)</span></h3>
+            <div class="gold-line"></div>
           </div>
+
+          <div class="sacraments-grid" id="sacramentsGrid"></div>
+        </section>
+
+        <!-- E. GALLERIA FOTOGRAFICA PARROCCHIALE CON LIGHTBOX -->
+        <section class="gallery-section" id="galerie">
+          <div class="section-header">
+            <h3><span class="cross-bullet">☩</span> <span data-i18n="galleryTitle">Galerie Foto din Viața Parohiei</span></h3>
+            <div class="gold-line"></div>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid"></div>
         </section>
 
       </div>
 
-      <!-- COLONNA DESTRA (SIDEBAR LITURGICA COME EPISCOPIA ITALIEI) -->
+      <!-- COLONNA DESTRA (SIDEBAR LITURGICA DENSA COME EPISCOPIA ITALIEI) -->
       <aside class="sidebar-column">
 
-        <!-- WIDGET 1: PROGRAMUL SLUJBELOR -->
+        <!-- WIDGET 1: PROSSIMA CELEBRAZIONE + PROGRAMMA SETTIMANALE -->
         <div class="sidebar-widget schedule-widget" id="program">
           <div class="widget-header">
-            <h3 data-i18n="scheduleWidgetTitle">Programul Slujbelor</h3>
+            <h3>☩ <span data-i18n="scheduleWidgetTitle">Programul Slujbelor</span></h3>
           </div>
-          <div class="widget-body" id="weeklyScheduleContainer">
-            <!-- Popolato dinamicamente da data.js -->
+          <div class="next-service-banner">
+            <span class="next-label" data-i18n="nextServiceLabel">Următoarea slujbă principală:</span>
+            <strong data-i18n="nextServiceValue">Duminică • 08:30 Utrenia | 10:00 Sf. Liturghie</strong>
           </div>
-          <div class="widget-footer-note" data-i18n="scheduleNote">
-            * Programul poate suferi modificări în perioadele de post și la sărbătorile din cursul săptămânii.
-          </div>
+          <div class="widget-body" id="weeklyScheduleContainer"></div>
+          <div class="widget-footer-note" data-i18n="scheduleNote"></div>
         </div>
 
-        <!-- WIDGET 2: PĂRINTELE PAROH -->
-        <div class="sidebar-widget priest-widget">
+        <!-- WIDGET 2: PREOTUL PAROH VASILE JORA -->
+        <div class="sidebar-widget priest-widget" id="preot-paroh">
           <div class="widget-header">
-            <h3 data-i18n="priestWidgetTitle">Părintele Paroh</h3>
+            <h3>☩ <span data-i18n="priestWidgetTitle">Preotul Paroh</span></h3>
           </div>
           <div class="widget-body priest-card-body">
-            <!-- Sostituisci con img/parinte-vasile.jpg quando hai la foto -->
-            <img src="https://placehold.co/180x180/FAF7F2/6B1D24?text=Pr.+Vasile+Jora" alt="Preot Paroh Vasile Jora" class="priest-avatar" />
+            <img src="https://placehold.co/200x200/FAF7F2/6B1D24?text=Pr.+Vasile+Jora" alt="Preot Paroh Vasile Jora" class="priest-avatar" />
             <h4>Preot Paroh Vasile Jora</h4>
-            <p class="priest-role" data-i18n="priestRoleDesc">Parohia Ortodoxă Română „Sfântul Cuvios Nicodim de la Tismana” – Ferrara</p>
-            <a href="#contact" class="btn-outline-gold" data-i18n="contactPriestBtn">Date de contact</a>
+            <p class="priest-role" data-i18n="priestRoleDesc"></p>
+            <div class="priest-actions">
+              <a href="#contact" class="btn-solid-burgundy" data-i18n="contactPriestBtn">Date de contact</a>
+              <a href="#taine" class="btn-outline-gold" data-i18n="bookBlessingBtn">Programare Sfeștanie / Spovedanie</a>
+            </div>
           </div>
         </div>
 
-        <!-- WIDGET 3: CALENDAR ORTODOX & SINAXAR -->
+        <!-- WIDGET 3: CALENDAR ORTODOX & SINAXARUL ZILEI -->
         <div class="sidebar-widget calendar-widget">
           <div class="widget-header">
-            <h3 data-i18n="calendarWidgetTitle">Calendar Ortodox</h3>
+            <h3>☩ <span data-i18n="calendarWidgetTitle">Calendar Ortodox & Sinaxar</span></h3>
           </div>
           <div class="widget-body">
             <div class="today-date-box">
               <span class="date-big" id="currentDayDisplay">14.12.2026</span>
-              <span class="date-sub" data-i18n="postCraciunLabel">Postul Nașterii Domnului</span>
+              <span class="date-sub" data-i18n="liturgicalSeasonLabel">Postul Nașterii Domnului</span>
+              <div class="fasting-pill" data-i18n="fastingRuleLabel">Rânduială: Post (Dezlegare conform calendarului)</div>
             </div>
+
+            <div class="sinaxar-mini">
+              <strong data-i18n="sinaxarTodayTitle">Pomenirea de astăzi:</strong>
+              <p data-i18n="sinaxarTodayText">Sfinții Mucenici Tirs, Calinic, Filimon și Arian; Sfântul Mucenic Apolonie.</p>
+            </div>
+
             <ul class="official-links-list">
-              <li><a href="https://www.calendar-ortodox.ro" target="_blank" rel="noopener">☩ <span data-i18n="linkFullCal">Vezi calendarul complet →</span></a></li>
-              <li><a href="https://www.episcopia-italiei.it/ro/index.php/theofania/sinaxar" target="_blank" rel="noopener">☩ <span data-i18n="linkSinaxar">Sinaxarul zilei (Episcopia Italiei) →</span></a></li>
-              <li><a href="https://www.trinitas.tv" target="_blank" rel="noopener">☩ Trinitas TV Live →</a></li>
+              <li><a href="https://www.calendar-ortodox.ro" target="_blank" rel="noopener">→ <span data-i18n="linkFullCal">Calendar Ortodox Complet (Patriarhia Română)</span></a></li>
+              <li><a href="https://www.episcopia-italiei.it/ro/index.php/theofania/sinaxar" target="_blank" rel="noopener">→ <span data-i18n="linkSinaxar">Sinaxarul zilei (Episcopia Italiei)</span></a></li>
+              <li><a href="https://doxologia.ro/vietile-sfintilor" target="_blank" rel="noopener">→ <span data-i18n="linkSaints">Viețile Sfinților (Doxologia.ro)</span></a></li>
+              <li><a href="https://www.trinitas.tv" target="_blank" rel="noopener">→ Trinitas TV Live</a></li>
             </ul>
           </div>
         </div>
 
-        <!-- WIDGET 4: SUSȚINEREA PAROHIEI (IBAN) -->
-        <div class="sidebar-widget donation-widget">
+        <!-- WIDGET 4: CUVÂNT DUHOVNICESC (CITAT DIN SFINȚII PĂRINȚI) -->
+        <div class="sidebar-widget spiritual-widget" id="cuvant-duhovnicesc">
           <div class="widget-header">
-            <h3 data-i18n="donationWidgetTitle">Susține Parohia</h3>
+            <h3>☩ <span data-i18n="spiritualWidgetTitle">Cuvânt de Folos</span></h3>
           </div>
           <div class="widget-body">
-            <p class="donation-text" data-i18n="donationText">
-              Contribuția dumneavoastră ajută la întreținerea bisericii și la activitățile filantropice ale parohiei noastre.
-            </p>
+            <blockquote class="patristic-quote" data-i18n="patristicQuote">
+              „Rugăciunea este lumina sufletului, adevărata cunoștință de Dumnezeu, mijlocitoare între Dumnezeu și oameni.”
+            </blockquote>
+            <span class="patristic-author" data-i18n="patristicAuthor">— Sfântul Ioan Gură de Aur</span>
+          </div>
+        </div>
+
+        <!-- WIDGET 5: SUSȚINEREA PAROHIEI (IBAN + COPIERE RAPIDĂ) -->
+        <div class="sidebar-widget donation-widget">
+          <div class="widget-header">
+            <h3>☩ <span data-i18n="donationWidgetTitle">Susține Parohia</span></h3>
+          </div>
+          <div class="widget-body">
+            <p class="donation-text" data-i18n="donationText"></p>
             <div class="iban-box">
-              <span class="iban-label">IBAN Parohie:</span>
+              <span class="iban-label" data-i18n="ibanHolderLabel">Titular: Parohia Ortodoxă Română Ferrara</span>
               <code id="parishIban">IT00 X000 0000 0000 0000 0000 000</code>
               <button type="button" class="copy-iban-btn" id="copyIbanBtn" data-i18n="copyBtn">Copiază IBAN</button>
             </div>
@@ -270,18 +391,32 @@
     </div>
   </main>
 
-  <!-- SEZIONE CONTATTI & MAPPA VIA CARLO MAYR 44 FERRARA -->
+  <!-- 9. BARRA SCORREVOLE CON I LOGHI ISTITUZIONALI ORTODOSSI (COME EPISCOPIA ITALIEI) -->
+  <section class="partners-marquee-section" aria-label="Portaluri Ortodoxe Oficiale">
+    <div class="container">
+      <div class="marquee-header">
+        <span data-i18n="marqueeTitle">PORTALURI ȘI INSTITUȚII ORTODOXE OFICIALE</span>
+      </div>
+    </div>
+    <div class="marquee-wrapper">
+      <div class="marquee-track" id="logosMarqueeTrack">
+        <!-- Popolato e duplicato automaticamente da app.js per scorrimento infinito fluido -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. SEZIONE CONTATTI & MAPPA VIA CARLO MAYR 44 FERRARA -->
   <section class="contact-section" id="contact">
     <div class="container contact-grid">
       <div class="contact-details">
         <span class="section-kicker" data-i18n="contactKicker">UNDE NE GĂSIȚI</span>
-        <h2 data-i18n="contactHeading">Contact și Localizare</h2>
-        <p data-i18n="contactIntro">Vă așteptăm cu drag la sfintele slujbe în Biserica „Sfinții Cosma și Damian” din centrul orașului Ferrara.</p>
+        <h2 data-i18n="contactHeading">Contact și Localizare în Ferrara</h2>
+        <p data-i18n="contactIntro"></p>
 
         <ul class="contact-list">
           <li>
             <strong>📍 <span data-i18n="addrLabel">Adresă Biserică:</span></strong>
-            <span>Via Carlo Mayr 44, 44121 Ferrara (FE), Italia</span>
+            <span>Biserica „Sfinții Cosma și Damian” — Via Carlo Mayr 44, 44121 Ferrara (FE), Italia</span>
           </li>
           <li>
             <strong>👤 <span data-i18n="priestContactLabel">Preot Paroh:</span></strong>
@@ -289,11 +424,15 @@
           </li>
           <li>
             <strong>📞 <span data-i18n="phoneLabel">Telefon / WhatsApp:</span></strong>
-            <span id="contactPhone">+39 000 000 0000 (în curs de actualizare)</span>
+            <span id="contactPhone"></span>
           </li>
           <li>
             <strong>✉️ Email:</strong>
-            <span id="contactEmail">ferrara@mitropolia.eu</span>
+            <span id="contactEmail"></span>
+          </li>
+          <li>
+            <strong>🕐 <span data-i18n="officeHoursLabel">Program Secretariat / Spovedanii:</span></strong>
+            <span data-i18n="officeHoursValue">Sâmbăta 17:00 – 19:00 & Duminica 08:30 – 13:00</span>
           </li>
         </ul>
       </div>
@@ -303,7 +442,7 @@
           title="Harta Parohia Ortodoxă Română Ferrara - Via Carlo Mayr 44"
           src="https://www.google.com/maps?q=Via+Carlo+Mayr+44,+44121+Ferrara+FE,+Italy&output=embed"
           width="100%"
-          height="320"
+          height="380"
           style="border:0;"
           allowfullscreen=""
           loading="lazy"
@@ -313,33 +452,60 @@
     </div>
   </section>
 
-  <!-- FOOTER ISTITUZIONALE -->
+  <!-- 11. FOOTER ISTITUZIONALE COMPLETO -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-col">
         <h4>Parohia „Sfântul Cuvios Nicodim de la Tismana”</h4>
-        <p data-i18n="footerDesc">Sub jurisdicția canonică a Episcopiei Ortodoxe Române a Italiei — Patriarhia Română.</p>
+        <p data-i18n="footerDesc"></p>
+        <p class="footer-jurisdiction">Episcopia Ortodoxă Română a Italiei • Protopopiatul Emilia-Romagna</p>
       </div>
+
       <div class="footer-col">
-        <h4 data-i18n="footerLinksTitle">Link-uri Utile</h4>
+        <h4 data-i18n="footerNavTitle">Navigare Rapidă</h4>
+        <ul>
+          <li><a href="#acasa" data-i18n="navHome">Acasă</a></li>
+          <li><a href="#sarbatoare" data-i18n="navFeast">Hram & Sărbători</a></li>
+          <li><a href="#program" data-i18n="navSchedule">Program Liturgic</a></li>
+          <li><a href="#istoric" data-i18n="navHistory">Istoric & Parohie</a></li>
+          <li><a href="#taine" data-i18n="navSacraments">Taine și Ierurgii</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footerLinksTitle">Link-uri Episcopale</h4>
         <ul>
           <li><a href="https://www.episcopia-italiei.it/ro" target="_blank" rel="noopener">Episcopia Ortodoxă Română a Italiei</a></li>
           <li><a href="https://patriarhia.ro" target="_blank" rel="noopener">Patriarhia Română</a></li>
           <li><a href="https://basilica.ro" target="_blank" rel="noopener">Agenția de Știri Basilica</a></li>
+          <li><a href="https://doxologia.ro" target="_blank" rel="noopener">Portalul Doxologia.ro</a></li>
         </ul>
       </div>
+
       <div class="footer-col">
         <h4 data-i18n="footerAddrTitle">Lăcaș de Cult</h4>
-        <p>Biserica „Sfinții Cosma și Damian”<br />Via Carlo Mayr 44, Ferrara (FE)</p>
+        <p>Biserica „Sfinții Cosma și Damian”<br />Via Carlo Mayr 44, 44121 Ferrara (FE)</p>
+        <p class="footer-patron">Hram: 26 Decembrie — Sf. Cuv. Nicodim de la Tismana</p>
       </div>
     </div>
+
     <div class="footer-bottom">
       <div class="container footer-bottom-inner">
-        <span>© 2026 Parohia Ortodoxă Română Ferrara. Toate drepturile rezervate.</span>
+        <span>© 2026 Parohia Ortodoxă Română „Sfântul Cuvios Nicodim de la Tismana” – Ferrara.</span>
         <span class="dev-credit">Realizat cu dragoste pentru parohie de Dumitru Florin Jr</span>
       </div>
     </div>
   </footer>
+
+  <!-- MODAL ARTICOLO COMPLETO ("CITEȘTE MAI DEPARTE") & LIGHTBOX FOTO -->
+  <div class="modal-backdrop" id="articleModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Închide">✕</button>
+      <div class="modal-meta" id="modalMeta"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
 
   <script src="data.js"></script>
   <script src="app.js"></script>
