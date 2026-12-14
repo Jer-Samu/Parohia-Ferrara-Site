@@ -1,0 +1,896 @@
+:root {
+  --bg-ivory: #FAF7F2;
+  --bg-card: #FFFFFF;
+  --bg-warm: #F2ECE1;
+  --burgundy: #6B1D24;
+  --burgundy-dark: #4E1319;
+  --gold: #C59B27;
+  --gold-light: #E2C572;
+  --navy: #181F2C;
+  --text-main: #232730;
+  --text-muted: #5C6270;
+  --border-subtle: #E4DCCA;
+  --shadow-sm: 0 4px 16px rgba(24, 31, 44, 0.06);
+  --shadow-md: 0 10px 30px rgba(24, 31, 44, 0.1);
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-ivory);
+  color: var(--text-main);
+  line-height: 1.65;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* TOP BAR */
+.top-bar {
+  background-color: var(--navy);
+  color: #E6E8EE;
+  font-size: 0.82rem;
+  border-bottom: 2px solid var(--gold);
+}
+
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 38px;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.top-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.top-links a {
+  color: #E6E8EE;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.top-links a:hover {
+  color: var(--gold-light);
+}
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lang-btn {
+  background: transparent;
+  border: 1px solid rgba(197, 155, 39, 0.5);
+  color: #FFF;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.lang-btn.active,
+.lang-btn:hover {
+  background: var(--gold);
+  color: var(--navy);
+  border-color: var(--gold);
+}
+
+/* HEADER */
+.site-header {
+  background: #FFFFFF;
+  box-shadow: var(--shadow-sm);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 22px;
+  padding-bottom: 22px;
+  gap: 20px;
+}
+
+.parish-brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.orthodox-crest {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  width: 78px;
+  height: 78px;
+}
+
+.diocese-tag {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--burgundy);
+  margin-bottom: 4px;
+}
+
+.brand-text h1 {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.25;
+}
+
+.parish-subtitle {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.priest-badge {
+  background: var(--bg-ivory);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.badge-label {
+  display: block;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.priest-badge strong {
+  font-family: 'Cinzel', serif;
+  font-size: 1.05rem;
+  color: var(--burgundy);
+}
+
+/* NAVIGATION */
+.main-nav {
+  background: var(--burgundy);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #FFF;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 0;
+  cursor: pointer;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.nav-list a {
+  display: block;
+  color: #FFF;
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 14px 18px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  background: var(--burgundy-dark);
+  color: var(--gold-light);
+}
+
+/* TROPAR BANNER (Episcopia signature element) */
+.tropar-banner {
+  background: linear-gradient(135deg, #F5EFE2 0%, #EFE5D1 100%);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 22px 0;
+  text-align: center;
+}
+
+.tropar-ornament {
+  color: var(--gold);
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+.tropar-quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.28rem;
+  font-style: italic;
+  font-weight: 600;
+  color: var(--navy);
+  max-width: 900px;
+  margin: 0 auto 8px;
+}
+
+.tropar-source {
+  font-style: normal;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--burgundy);
+}
+
+/* SPECIAL FEAST / HRAM SECTION */
+.special-feast-section {
+  padding: 32px 0 12px;
+}
+
+.feast-card {
+  background: #FFFFFF;
+  border: 2px solid var(--gold);
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.feast-badge {
+  display: inline-block;
+  background: var(--burgundy);
+  color: #FFF;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.feast-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.feast-info h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.feast-desc {
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.feast-highlights {
+  display: grid;
+  gap: 10px;
+}
+
+.feast-day-row {
+  background: var(--bg-ivory);
+  border-left: 4px solid var(--burgundy);
+  padding: 10px 14px;
+  border-radius: 0 6px 6px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.feast-day-row strong {
+  color: var(--burgundy);
+  font-size: 0.92rem;
+}
+
+.feast-day-row span {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.icon-frame {
+  background: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.icon-frame img {
+  width: 100%;
+  max-height: 290px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.icon-caption {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+/* MAIN 2-COLUMN LAYOUT */
+.main-content {
+  padding: 28px 0 50px;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 2.1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/* HERO SHOWCASE */
+.church-showcase {
+  background: #FFF;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 32px;
+}
+
+.showcase-media {
+  position: relative;
+}
+
+.showcase-media img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  display: block;
+}
+
+.showcase-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  background: linear-gradient(to top, rgba(24, 31, 44, 0.92), rgba(24, 31, 44, 0.2));
+  color: #FFF;
+  padding: 28px 24px 22px;
+}
+
+.showcase-pill {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.showcase-overlay h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.7rem;
+  line-height: 1.25;
+}
+
+/* SECTION HEADERS */
+.section-header {
+  margin-bottom: 20px;
+}
+
+.section-header h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.28rem;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cross-bullet {
+  color: var(--burgundy);
+}
+
+.gold-line {
+  height: 2px;
+  width: 80px;
+  background: var(--gold);
+  margin-top: 6px;
+}
+
+/* NEWS FEED (Episcopia date-badge style) */
+.news-section {
+  margin-bottom: 36px;
+}
+
+.news-list {
+  display: grid;
+  gap: 18px;
+}
+
+.news-item {
+  background: #FFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  gap: 18px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s;
+}
+
+.news-item:hover {
+  transform: translateY(-2px);
+}
+
+.news-date-box {
+  flex-shrink: 0;
+  width: 62px;
+  height: 68px;
+  background: var(--burgundy);
+  color: #FFF;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid var(--gold);
+}
+
+.news-day {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.news-month {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 3px;
+}
+
+.news-body h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  color: var(--navy);
+  margin-bottom: 6px;
+  line-height: 1.25;
+}
+
+.news-body p {
+  font-size: 0.93rem;
+  color: var(--text-muted);
+}
+
+/* HISTORY & SACRAMENTS */
+.history-section {
+  margin-bottom: 36px;
+}
+
+.history-box {
+  background: #FFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.history-box p {
+  margin-bottom: 14px;
+  font-size: 0.96rem;
+}
+
+.info-note {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--burgundy);
+  background: var(--bg-ivory);
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.sacraments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.sacrament-card {
+  background: #FFF;
+  border: 1px solid var(--border-subtle);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow-sm);
+}
+
+.sacrament-card h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.02rem;
+  color: var(--burgundy);
+  margin-bottom: 8px;
+}
+
+.sacrament-card p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* SIDEBAR WIDGETS */
+.sidebar-column {
+  display: grid;
+  gap: 24px;
+}
+
+.sidebar-widget {
+  background: #FFF;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.widget-header {
+  background: var(--navy);
+  color: #FFF;
+  padding: 13px 18px;
+  border-bottom: 2px solid var(--gold);
+}
+
+.widget-header h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+}
+
+.widget-body {
+  padding: 18px;
+}
+
+.schedule-row {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+
+.schedule-row:last-child {
+  border-bottom: none;
+}
+
+.schedule-day {
+  display: block;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--burgundy);
+}
+
+.schedule-time {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+.widget-footer-note {
+  background: var(--bg-ivory);
+  padding: 10px 18px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* PRIEST WIDGET */
+.priest-card-body {
+  text-align: center;
+}
+
+.priest-avatar {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--gold);
+  margin-bottom: 12px;
+}
+
+.priest-card-body h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.08rem;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.priest-role {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.btn-outline-gold {
+  display: inline-block;
+  border: 1px solid var(--burgundy);
+  color: var(--burgundy);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 5px;
+  transition: all 0.2s;
+}
+
+.btn-outline-gold:hover {
+  background: var(--burgundy);
+  color: #FFF;
+}
+
+/* CALENDAR WIDGET */
+.today-date-box {
+  background: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.date-big {
+  display: block;
+  font-family: 'Cinzel', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--burgundy);
+}
+
+.date-sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.official-links-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.official-links-list a {
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.official-links-list a:hover {
+  color: var(--burgundy);
+}
+
+/* DONATION WIDGET */
+.donation-text {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.iban-box {
+  background: var(--bg-ivory);
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.iban-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.iban-box code {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 4px 0 10px;
+  word-break: break-all;
+}
+
+.copy-iban-btn {
+  width: 100%;
+  background: var(--burgundy);
+  color: #FFF;
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.copy-iban-btn:hover {
+  background: var(--burgundy-dark);
+}
+
+/* CONTACT & MAP */
+.contact-section {
+  background: var(--bg-warm);
+  border-top: 1px solid var(--border-subtle);
+  padding: 46px 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.section-kicker {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--burgundy);
+}
+
+.contact-details h2 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.6rem;
+  color: var(--navy);
+  margin: 4px 0 10px;
+}
+
+.contact-list {
+  list-style: none;
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.contact-list li {
+  background: #FFF;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--border-subtle);
+  font-size: 0.92rem;
+}
+
+.contact-map iframe {
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--navy);
+  color: #D5D9E2;
+  padding-top: 40px;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+  padding-bottom: 32px;
+}
+
+.footer-col h4 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold-light);
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.footer-col p,
+.footer-col li {
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col a {
+  color: #D5D9E2;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: var(--gold-light);
+}
+
+.footer-bottom {
+  background: #10151F;
+  padding: 14px 0;
+  font-size: 0.8rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dev-credit {
+  color: var(--gold-light);
+}
+
+/* RESPONSIVE */
+@media (max-width: 920px) {
+  .main-grid,
+  .feast-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .priest-badge {
+    text-align: left;
+    width: 100%;
+  }
+}
+
+@media (max-width: 680px) {
+  .mobile-menu-toggle {
+    display: block;
+  }
+
+  .nav-list {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-list.open {
+    display: flex;
+  }
+
+  .brand-text h1 {
+    font-size: 1.25rem;
+  }
+
+  .showcase-media img {
+    height: 240px;
+  }
+}
