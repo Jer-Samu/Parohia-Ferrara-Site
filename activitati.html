@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activități și Viața Comunității – Parohia Ortodoxă Română „Sfântul Cuvios Nicodim de la Tismana” Ferrara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-links">
+        <a href="https://www.episcopia-italiei.it/ro" target="_blank" rel="noopener">Episcopia Italiei</a>
+        <span class="sep">•</span>
+        <a href="https://patriarhia.ro" target="_blank" rel="noopener">Patriarhia Română</a>
+        <span class="sep">•</span>
+        <a href="https://basilica.ro" target="_blank" rel="noopener">Basilica.ro</a>
+        <span class="sep">•</span>
+        <a href="https://doxologia.ro" target="_blank" rel="noopener">Doxologia.ro</a>
+        <span class="sep">•</span>
+        <a href="https://www.calendar-ortodox.ro" target="_blank" rel="noopener" data-i18n="topCalendar">Calendar Ortodox</a>
+      </div>
+      <div class="top-right-tools">
+        <div class="lang-switch">
+          <span class="lang-label" data-i18n="selectLang">Limba:</span>
+          <button type="button" class="lang-btn active" data-lang="ro">RO</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="parish-brand">
+        <div class="orthodox-crest" aria-hidden="true">
+          <svg viewBox="0 0 120 140" width="66" height="76" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="70" r="56" stroke="#C59B27" stroke-width="2" fill="#FAF7F2"/>
+            <circle cx="60" cy="70" r="50" stroke="#6B1D24" stroke-width="1" stroke-dasharray="3 3"/>
+            <rect x="56" y="18" width="8" height="104" rx="1.5" fill="#C59B27"/>
+            <rect x="40" y="34" width="40" height="6.5" rx="1.5" fill="#C59B27"/>
+            <rect x="24" y="58" width="72" height="8.5" rx="1.5" fill="#C59B27"/>
+            <polygon points="42,102 78,89 78,96 42,109" fill="#C59B27"/>
+            <text x="31" y="49" fill="#6B1D24" font-family="Cinzel, serif" font-size="10" font-weight="700">IC</text>
+            <text x="75" y="49" fill="#6B1D24" font-family="Cinzel, serif" font-size="10" font-weight="700">XC</text>
+            <text x="27" y="79" fill="#6B1D24" font-family="Cinzel, serif" font-size="9" font-weight="700">NI</text>
+            <text x="77" y="79" fill="#6B1D24" font-family="Cinzel, serif" font-size="9" font-weight="700">KA</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="diocese-tag" data-i18n="dioceseName">Episcopia Ortodoxă Română a Italiei • Protopopiatul Emilia-Romagna</span>
+          <div class="site-main-title" data-i18n="parishTitle">Parohia „Sfântul Cuvios Nicodim de la Tismana”</div>
+          <p class="parish-subtitle" data-i18n="parishLocation">Ferrara — Biserica „Sfinții Cosma și Damian” (Via Carlo Mayr 44)</p>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <div class="priest-badge">
+          <span class="badge-label" data-i18n="parishPriestLabel">Preot Paroh</span>
+          <strong>Pr. Vasile Jora</strong>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Meniu principal">
+      <div class="container nav-inner">
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-expanded="false">☰ <span data-i18n="menuLabel">Meniu Parohie</span></button>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" data-i18n="navHome">ACASĂ</a></li>
+          <li class="has-dropdown">
+            <a href="istoric.html" data-i18n="navParish">PAROHIA ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="istoric.html#parohie" data-i18n="dropHistory">Istoricul Parohiei</a></li>
+              <li><a href="istoric.html#biserica" data-i18n="dropChurch">Biserica „Sfinții Cosma și Damian”</a></li>
+              <li><a href="istoric.html#sfantul" data-i18n="dropSaint">Sfântul Cuvios Nicodim</a></li>
+              <li><a href="istoric.html#galerie" data-i18n="dropGallery">Galerie Foto</a></li>
+            </ul>
+          </li>
+          <li><a href="program.html#sarbatoare" class="highlight-nav" data-i18n="navFeast">HRAM & SĂRBĂTORI</a></li>
+          <li><a href="program.html" data-i18n="navSchedule">PROGRAM LITURGIC</a></li>
+          <li class="has-dropdown">
+            <a href="activitati.html" class="active" data-i18n="navActivities">ACTIVITĂȚI ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="activitati.html#scoala" data-i18n="dropSchool">Școala Parohială</a></li>
+              <li><a href="activitati.html#tineri" data-i18n="dropYouth">Grupul de Tineri</a></li>
+              <li><a href="activitati.html#cor" data-i18n="dropChoir">Corul Parohiei</a></li>
+              <li><a href="activitati.html#filantropie" data-i18n="dropCharity">Activitate Filantropică</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="taine.html" data-i18n="navResources">RESURSE & TAINE ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="taine.html#botez" data-i18n="dropBaptism">Sfântul Botez</a></li>
+              <li><a href="taine.html#cununie" data-i18n="dropWedding">Sfânta Cununie</a></li>
+              <li><a href="taine.html#sfestanie" data-i18n="dropBlessing">Sfeștanie și Spovedanie</a></li>
+              <li><a href="taine.html#parastas" data-i18n="dropSpiritual">Parastas și Pomeniri</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#contact" data-i18n="navContact">CONTACT & DONAȚII</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER PAGINA INTERNA -->
+  <section class="subpage-banner">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html" data-i18n="navHome">ACASĂ</a> / <span data-i18n="navActivities">ACTIVITĂȚI</span>
+      </div>
+      <h1 data-i18n="activitiesSectionTitle">Viața și Activitățile Comunității</h1>
+      <p>Educație creștină, implicarea tinerilor, cântare liturgică și sprijin filantropic în Parohia din Ferrara</p>
+    </div>
+  </section>
+
+  <!-- CONTENUTO PRINCIPALE A 2 COLONNE -->
+  <main class="main-content">
+    <div class="container main-grid">
+      <div class="content-column">
+
+        <!-- 1. ȘCOALA PAROHIALĂ -->
+        <article class="editorial-card" id="scoala">
+          <img src="https://placehold.co/960x360/6B1D24/FAF7F2?text=%C8%98coala+Parohial%C4%83+din+Ferrara+%E2%80%A2+Educa%C8%9Bie+%C8%99i+Tradi%C8%9Bie" alt="Școala Parohială Ferrara" class="featured-img" />
+          <h2 data-i18n="dropSchool">📖 Școala Parohială și Cateheza Copiilor</h2>
+          <p>Școala Parohială reprezintă una dintre cele mai frumoase lucrări ale comunității noastre din Ferrara. Aici copiii crescuți în Italia au ocazia să descopere frumusețea credinței ortodoxe, limba română, istoria și tradițiile strămoșești într-o atmosferă caldă și prietenoasă.</p>
+          <h3>Ce facem la întâlnirile Școlii Parohiale:</h3>
+          <ul class="editorial-list">
+            <li><strong>Cateheză pe înțelesul copiilor:</strong> povestiri biblice, viața sfinților, însemnătatea marilor praznice și a Sfintei Liturghii.</li>
+            <li><strong>Limbă, cultură și tradiții românești:</strong> poezii, cântece populare, obiceiuri de Crăciun, Paști și Ziua Națională.</li>
+            <li><strong>Ateliere creative și de pictură pe sticlă / icoane:</strong> pregătirea de daruri și expoziții cu ocazia Hramului Parohiei.</li>
+          </ul>
+          <div class="info-note">Pentru înscrierea copiilor la Școala Parohială, părinții se pot adresa direct Părintelui Paroh Vasile Jora sau Doamnei Preoteasă după Sfânta Liturghie.</div>
+        </article>
+
+        <!-- 2. GRUPUL DE TINERI -->
+        <article class="editorial-card" id="tineri">
+          <img src="https://placehold.co/960x360/161D2A/C59B27?text=Grupul+de+Tineri+Ortodoc%C8%99i+din+Ferrara" alt="Grupul de Tineri Ferrara" class="featured-img" />
+          <h2 data-i18n="dropYouth">🕊️ Grupul de Tineri al Parohiei</h2>
+          <p>Tinerii din Ferrara și din localitățile învecinate sunt sufletul activ al parohiei noastre, implicându-se cu entuziasm în viața liturgică, în organizarea evenimentelor comunitare și în proiectele de comunicare și voluntariat.</p>
+          <ul class="editorial-list">
+            <li><strong>Implicare la altar și în organizare:</strong> pregătirea bisericii pentru marile sărbători, procesiuni și agapele parohiale.</li>
+            <li><strong>Participare la întâlnirile Nepsis / Episcopia Italiei:</strong> legătura frățească cu tinerii ortodocși din întreg Protopopiatul Emilia-Romagna.</li>
+            <li><strong>Seri duhovnicești și dialog:</strong> discuții deschise despre credință, familie, școală și provocările tinerilor de astăzi.</li>
+          </ul>
+        </article>
+
+        <!-- 3. CORUL PAROHIEI -->
+        <article class="editorial-card" id="cor">
+          <img src="https://placehold.co/960x360/4A1116/E6C875?text=Corul+Parohiei+%C8%99i+C%C3%A2ntarea+Liturgic%C4%83" alt="Corul Parohiei Ferrara" class="featured-img" />
+          <h2 data-i18n="dropChoir">🎶 Corul Parohiei și Cântarea la Strană</h2>
+          <p>Cântarea bisericească înalță sufletul la rugăciune și unește întreaga adunare într-un singur glas. Corul parohiei noastre împodobește Sfânta Liturghie duminicală, slujbele din Postul Mare, Prohodul Domnului și concertele de colinde tradiționale.</p>
+          <p>Toți cei care au dragoste pentru cântarea bisericească și doresc să se alăture corului sau stranei sunt așteptați cu mare bucurie la repetiții.</p>
+        </article>
+
+        <!-- 4. ACTIVITATEA FILANTROPICĂ -->
+        <article class="editorial-card" id="filantropie">
+          <img src="https://placehold.co/960x360/232E42/FAF7F2?text=Activitatea+Social-Filantropic%C4%83+%C8%99i+Milostenia" alt="Activitate Filantropică Ferrara" class="featured-img" />
+          <h2 data-i18n="dropCharity">🤝 Activitatea Social-Filantropică</h2>
+          <p>Credința lucrătoare prin iubire se arată în grija concretă față de aproapele. Parohia noastră desfășoară colecte de alimente, îmbrăcăminte și ajutoare financiare pentru familiile aflate în dificultate din Ferrara, pentru bolnavi și pentru cazuri umanitare sprijinite de Episcopia Ortodoxă Română a Italiei.</p>
+        </article>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar-column">
+        <div class="sidebar-widget schedule-widget">
+          <div class="widget-header"><h3>☩ <span data-i18n="scheduleWidgetTitle">Programul Slujbelor</span></h3></div>
+          <div class="widget-body" id="weeklyScheduleContainer"></div>
+        </div>
+
+        <div class="sidebar-widget priest-widget">
+          <div class="widget-header"><h3>☩ <span data-i18n="priestWidgetTitle">Preotul Paroh</span></h3></div>
+          <div class="widget-body priest-card-body">
+            <img src="https://placehold.co/200x200/FAF7F2/6B1D24?text=Pr.+Vasile+Jora" alt="Preot Paroh Vasile Jora" class="priest-avatar" />
+            <h4>Preot Paroh Vasile Jora</h4>
+            <p class="priest-role" data-i18n="priestRoleDesc"></p>
+            <div class="priest-actions">
+              <a href="index.html#contact" class="btn-solid-burgundy" data-i18n="contactPriestBtn">Date de contact</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-widget spiritual-widget">
+          <div class="widget-header"><h3>☩ <span data-i18n="spiritualWidgetTitle">Cuvânt de Folos</span></h3></div>
+          <div class="widget-body">
+            <blockquote class="patristic-quote" data-i18n="patristicQuote"></blockquote>
+            <span class="patristic-author" data-i18n="patristicAuthor"></span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- MARQUEE LOGHI -->
+  <section class="partners-marquee-section">
+    <div class="container"><div class="marquee-header"><span data-i18n="marqueeTitle">PORTALURI ȘI INSTITUȚII ORTODOXE OFICIALE</span></div></div>
+    <div class="marquee-wrapper"><div class="marquee-track" id="logosMarqueeTrack"></div></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>Parohia „Sfântul Cuvios Nicodim de la Tismana”</h4>
+        <p data-i18n="footerDesc"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footerNavTitle">Navigare Rapidă</h4>
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="istoric.html">Istoric & Parohie</a></li>
+          <li><a href="program.html">Program Liturgic</a></li>
+          <li><a href="activitati.html">Activități</a></li>
+          <li><a href="taine.html">Taine și Ierurgii</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footerAddrTitle">Lăcaș de Cult</h4>
+        <p>Biserica „Sfinții Cosma și Damian”<br />Via Carlo Mayr 44, 44121 Ferrara (FE)</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 Parohia Ortodoxă Română „Sfântul Cuvios Nicodim de la Tismana” – Ferrara.</span>
+        <span class="dev-credit">Realizat cu dragoste pentru parohie de Dumitru Florin Jr</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="articleModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn">✕</button>
+      <div class="modal-meta" id="modalMeta"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
