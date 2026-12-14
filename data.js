@@ -20,8 +20,8 @@ const PARISH_DATA = {
     navSacraments: "TAINE ȘI IERURGII",
     navContact: "CONTACT & DONAȚII",
 
-    troparText: "„Întru tine, Părinte, cu osârdie s-a mântuit cel după chip; că luând crucea, ai urmat lui Hristos și lucrând ai învățat să nu se uite la trup, căci este trecător, ci să poarte grijă de suflet, de lucrul cel nemuritor.”",
-    troparRef: "Troparul Sfântului Cuvios Nicodim de la Tismana (26 Decembrie)",
+    troparText: "„Celui Ce a Răsărit din Fecioara, Mai Marelui Păstorilor, ca o oaie de turmă ai urmat, Părinte al nostru Sfinte Nicodim. Cu postul, cu privegherea şi cu rugăciunile, te-ai făcut lucrător sfinţit de cele cereşti, tămăduind sufletele celor ce aleargă la tine cu credinţă. Pentru aceasta strigăm: Slavă Celui Ce te-a preaslăvit pe tine; Slavă Celui Ce ţi-a dat ţie putere; Slavă Celui Ce a arătat tuturor prin tine îndreptare.”",
+    troparRef: "Troparul Sfântului Cuvios Nicodim de la Tismana, Glasul 1 (26 Decembrie)",
 
     feastTag: "EVENIMENT SPECIAL • HRAMUL PAROHIEI",
     feastTitle: "Nașterea Domnului și Hramul Parohiei — Sfântul Cuvios Nicodim de la Tismana",
@@ -114,8 +114,8 @@ const PARISH_DATA = {
     navSacraments: "SACRAMENTI",
     navContact: "CONTATTI & DONAZIONI",
 
-    troparText: "„In te, o Padre, fu fedelmente salvato ciò che è ad immagine di Dio; poiché presa la croce hai seguito Cristo, e con le opere hai insegnato a non curarsi della carne che passa, ma ad aver cura dell'anima, cosa immortale.”",
-    troparRef: "Tropario di San Nicodemo di Tismana (26 Dicembre)",
+    troparText: "„A Colui che è sorto dalla Vergine, al Sommo Pastore, come una pecora del gregge hai seguito, Padre nostro Santo Nicodemo. Con il digiuno, con la veglia e con le preghiere ti sei reso operaio santificato dalle cose celesti, guarendo le anime di coloro che accorrono a te con fede. Per questo gridiamo: Gloria a Colui che ti ha glorificato; Gloria a Colui che ti ha dato potenza; Gloria a Colui che ha mostrato a tutti per mezzo tuo la retta via.”",
+    troparRef: "Tropario di San Nicodemo di Tismana, Tono 1 (26 Dicembre)",
 
     feastTag: "EVENTO SPECIALE • FESTA PATRONALE",
     feastTitle: "Natività del Signore e Festa Patronale — San Nicodemo di Tismana",
